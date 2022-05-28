@@ -41,4 +41,12 @@ Bu kitob bir betli web sayt yaratishni python tilida tayyorlash uchun qo'llanma.
 
 # Oltinchi bo'lim: Algorimtlar
 
+## Erastoden reshet orqali oddiy raqamlarni qidirish
+
+### Reshet Erastofen algoritmi
+
+O'z o'zidan bu algoritm o'zidan juda ham ko'plab massiv raqamlar yaratadi. 2 dan to m gacha berilgan, maksimal katta raqam. Massivdagi barcha raqamlar - oddiy raqamlarga kandidat. 
+
+![](thttps://t.me/rocket_program/245)
+
 # Oxirgi so'z
