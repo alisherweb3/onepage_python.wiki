@@ -47,6 +47,6 @@ Bu kitob bir betli web sayt yaratishni python tilida tayyorlash uchun qo'llanma.
 
 O'z o'zidan bu algoritm o'zidan juda ham ko'plab massiv raqamlar yaratadi. 2 dan to m gacha berilgan, maksimal katta raqam. Massivdagi barcha raqamlar - oddiy raqamlarga kandidat. 
 
-![](thttps://t.me/rocket_program/245)
+![](https://github.com/alisherweb3/onepage_python/blob/main/2022-05-28_20-06-23.png)
 
 # Oxirgi so'z
